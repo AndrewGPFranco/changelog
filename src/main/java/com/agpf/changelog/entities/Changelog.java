@@ -2,8 +2,6 @@ package com.agpf.changelog.entities;
 
 import jakarta.persistence.*;
 import lombok.*;
-import org.hibernate.annotations.CreationTimestamp;
-import org.hibernate.annotations.UpdateTimestamp;
 
 import java.time.LocalDateTime;
 import java.util.UUID;
@@ -33,11 +31,11 @@ public class Changelog {
     @Column(name = "username", length = 25)
     private String username;
 
-    @CreationTimestamp
+    @NonNull
     @Column(name = "created_at", columnDefinition = "TIMESTAMP")
     private LocalDateTime createdAt;
 
-    @UpdateTimestamp
+    @NonNull
     @Column(name = "updated_at", columnDefinition = "TIMESTAMP")
     private LocalDateTime updatedAt;
 
