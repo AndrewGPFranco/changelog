@@ -25,7 +25,7 @@ public class Changelog {
     private String version;
 
     @NonNull
-    @Column(name = "description", nullable = false)
+    @Column(name = "description", nullable = false, length = 5000)
     private String description;
 
     @Column(name = "username", length = 25)
